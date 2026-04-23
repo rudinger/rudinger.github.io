@@ -1,0 +1,642 @@
+- "year": !!int |-
+    2026
+  "papers":
+  - "title": |-
+      BenchMarker: An Education-Inspired Toolkit for Highlighting Flaws in Multiple-Choice Benchmarks
+    "authors": |-
+      Nishant Balepur, B. Rajasekaran, Jane Oh, M. Xie, Atrey Desai, Vipul Gupta, Steven Moore, Eunsol Choi, Rachel Rudinger, J. Boyd-Graber
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/c894cc8b2bb1e5b3b29b3b2dbded227e26c221ae
+  - "title": |-
+      Take Out Your Calculators: Estimating the Real Difficulty of Question Items with LLM Student Simulations
+    "authors": |-
+      Christabel Acquaye, Yi Ting Huang, Marine Carpuat, Rachel Rudinger
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f37f7bba27a0012d37440d73917fb0901916663e
+- "year": !!int |-
+    2025
+  "papers":
+  - "title": |-
+      Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers
+    "authors": |-
+      Nishant Balepur, Atrey Desai, Rachel Rudinger
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/1825daa7ae6e6c15a49f3ab8df16f9a21ed50f4f
+  - "title": |-
+      Speaking the Right Language: The Impact of Expertise Alignment in User-AI Interactions
+    "authors": |-
+      Shramay Palta, Nirupama Chandrasekaran, Rachel Rudinger, Scott Counts
+    "venue": |-
+      IJCNLP-AACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/30f954b5817deebd9c83355bca20610b59569762
+  - "title": |-
+      NLI under the Microscope: What Atomic Hypothesis Decomposition Reveals
+    "authors": |-
+      Neha Srikanth, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/5777a9a702801e032442a39a11987b9f8ed37aea
+  - "title": |-
+      Tracking Evolving Relationship Between Characters in Books in the Era of Large Language Models
+    "authors": |-
+      Abhilasha Sancheti, Rachel Rudinger
+    "venue": |-
+      Proceedings of the The 7th Workshop on Narrative Understanding
+    "pdf": |-
+      https://www.semanticscholar.org/paper/789f586df8465a3c630b510f2ab5a554c89bc08e
+  - "title": |-
+      Multiple LLM Agents Debate for Equitable Cultural Alignment
+    "authors": |-
+      Dayeon Ki, Rachel Rudinger, Tianyi Zhou, Marine Carpuat
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/7a7eed6dcf2587f5a9c507266f0d9ba865246edd
+  - "title": |-
+      On the Mutual Influence of Gender and Occupation in LLM Representations
+    "authors": |-
+      Haozhe An, Connor Baumler, Abhilasha Sancheti, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/7c8f623f131e9784380f8072261ede4072bb4aa3
+  - "title": |-
+      Everything is Plausible: Investigating the Impact of LLM Rationales on Human Notions of Plausibility
+    "authors": |-
+      Shramay Palta, Peter Rankel, Sarah Wiegreffe, Rachel Rudinger
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/a109a00cd7194a1a09c616d0a5d467618cbd5b32
+  - "title": |-
+      Language Models Predict Empathy Gaps Between Social In-groups and Out-groups
+    "authors": |-
+      Yu Hou, Hal Daumé III, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/aeaf287733a97296b2e80374cbab96f1bcc94a98
+  - "title": |-
+      Whose Boat Does it Float? Improving Personalization in Preference Tuning via Inferred User Personas
+    "authors": |-
+      Nishant Balepur, Vishakh Padmakumar, Fumeng Yang, Shi Feng, Rachel Rudinger, J. Boyd-Graber
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/af0bd618ed97579b044f7540e8c128832a52d5ee
+  - "title": |-
+      'Rich Dad, Poor Lad': How do Large Language Models Contextualize Socioeconomic Factors in College Admission ?
+    "authors": |-
+      H. Nghiem, Phuong-Anh Nguyen-Le, John J. Prindle, Rachel Rudinger, Hal Daumé III
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.semanticscholar.org/paper/bc706e1c98b650be1fe5d8d91004a71de62a1382
+  - "title": |-
+      Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with Ubuntu Chat Logs
+    "authors": |-
+      Rupak Sarkar, Neha Srikanth, Taylor Hudson, Rachel Rudinger, C. Bonial, Philip Resnik
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/c6d2100051970dcd23b497fcce34cdbb39944f20
+  - "title": |-
+      FRIDA to the Rescue! Analyzing Synthetic Data Effectiveness in Object-Based Common Sense Reasoning for Disaster Response
+    "authors": |-
+      Mollie Shichman, C. Bonial, Austin Blodgett, Taylor Hudson, Francis Ferraro, Rachel Rudinger
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/cf606260a0a45905461021443dc58b8b3adb951a
+  - "title": |-
+      Which of These Best Describes Multiple Choice Evaluation with LLMs? A) Forced B) Flawed C) Fixable D) All of the Above
+    "authors": |-
+      Nishant Balepur, Rachel Rudinger, J. Boyd-Graber
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/d24f355d004362e7cfc2717acc6488effa4b64b5
+  - "title": |-
+      No Questions are Stupid, but some are Poorly Posed: Understanding Poorly-Posed Information-Seeking Questions
+    "authors": |-
+      Neha Srikanth, Rachel Rudinger, J. Boyd-Graber
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/edef75f7b631527d353c6ef3c01d34aa3bbd4c38
+- "year": !!int |-
+    2024
+  "papers":
+  - "title": |-
+      Do Large Language Models Discriminate in Hiring Decisions on the Basis of Race, Ethnicity, and Gender?
+    "authors": |-
+      Haozhe An, Christabel Acquaye, Colin Wang, Zongxia Li, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://arxiv.org/pdf/2406.10486
+  - "title": |-
+      On the Influence of Gender and Race in Romantic Relationship Prediction from Large Language Models
+    "authors": |-
+      Abhilasha Sancheti, Haozhe An, Rachel Rudinger
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.semanticscholar.org/paper/255e98fd5f94c733c8d35e60335a5626a244518e
+  - "title": |-
+      Artifacts or Abduction: How Do LLMs Answer Multiple-Choice Questions Without the Question?
+    "authors": |-
+      Nishant Balepur, Abhilasha Ravichander, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/2ecf11920fbc331333520a46711df2322b77f8b6
+  - "title": |-
+      PropBank-Powered Data Creation: Utilizing Sense-Role Labelling to Generate Disaster Scenario Data
+    "authors": |-
+      Mollie Shichman, C. Bonial, Taylor Hudson, Austin Blodgett, Francis Ferraro, Rachel Rudinger
+    "venue": |-
+      DMR
+    "pdf": |-
+      https://www.semanticscholar.org/paper/36b586f24456d95ea6fda6411e5c5b8319c9a076
+  - "title": |-
+      Reverse Question Answering: Can an LLM Write a Question so Hard (or Bad) that it Can't Answer?
+    "authors": |-
+      Nishant Balepur, Feng Gu, Abhilasha Ravichander, Shi Feng, J. Boyd-Graber, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/996cfd7cf8a57ddf13dde04154211d0f92284af6
+  - "title": |-
+      Natural Language Inference Improves Compositionality in Vision-Language Models
+    "authors": |-
+      Paola Cascante-Bonilla, Yu Hou, Y. Cao, Hal Daumé III, Rachel Rudinger
+    "venue": |-
+      ICLR
+    "pdf": |-
+      https://www.semanticscholar.org/paper/9bd698981030758a285c82b038af1e266d7a85f1
+  - "title": |-
+      Susu Box or Piggy Bank: Assessing Cultural Commonsense Knowledge between Ghana and the US
+    "authors": |-
+      Christabel Acquaye, Haozhe An, Rachel Rudinger
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.semanticscholar.org/paper/a3357c562e46cbdad632737c73628869c02b95b2
+  - "title": |-
+      Is Your Large Language Model Knowledgeable or a Choices-Only Cheater?
+    "authors": |-
+      Nishant Balepur, Rachel Rudinger
+    "venue": |-
+      KNOWLLM
+    "pdf": |-
+      https://www.semanticscholar.org/paper/c11e7f5fb8f85da8a537c0207bf977898dca6ecb
+  - "title": |-
+      Plausibly Problematic Questions in Multiple-Choice Benchmarks for Commonsense Reasoning
+    "authors": |-
+      Shramay Palta, Nishant Balepur, Peter Rankel, Sarah Wiegreffe, Marine Carpuat, Rachel Rudinger
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.semanticscholar.org/paper/d46c1b5f457ab2f37f834ff07cdd1ae15667a648
+  - "title": |-
+      How Often Are Errors in Natural Language Reasoning Due to Paraphrastic Variability?
+    "authors": |-
+      Neha Srikanth, Marine Carpuat, Rachel Rudinger
+    "venue": |-
+      TACL
+    "pdf": |-
+      https://doi.org/10.1162/tacl_a_00692
+  - "title": |-
+      Assessing Common Ground through Language-based Cultural Consensus in Humans and Large Language Models
+    "authors": |-
+      Sophie Domanski, Rachel Rudinger, Marine Carpuat, Patrick Shafto, Yi Ting Huang
+    "venue": |-
+      Annual Meeting of the Cognitive Science Society
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f9081a57d314278fbabbcbd3535045f1315bc204
+- "year": !!int |-
+    2023
+  "papers":
+  - "title": |-
+      Pregnant Questions: The Importance of Pragmatic Awareness in Maternal Health Question Answering
+    "authors": |-
+      Neha Srikanth, Rupak Sarkar, Rachel Rudinger, J. Boyd-Graber
+    "venue": |-
+      NAACL
+    "pdf": |-
+      http://arxiv.org/pdf/2311.09542
+  - "title": |-
+      It's Not Easy Being Wrong: Large Language Models Struggle with Process of Elimination Reasoning
+    "authors": |-
+      Nishant Balepur, Shramay Palta, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://arxiv.org/pdf/2311.07532
+  - "title": |-
+      FORK: A Bite-Sized Test Set for Probing Culinary Cultural Biases in Commonsense Reasoning Models
+    "authors": |-
+      Shramay Palta, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://aclanthology.org/2023.findings-acl.631.pdf
+  - "title": |-
+      Use Defines Possibilities: Reasoning about Object Function to Interpret and Execute Robot Instructions
+    "authors": |-
+      Mollie Shichman, C. Bonial, Austin Blodgett, Taylor Hudson, Francis Ferraro, Rachel Rudinger
+    "venue": |-
+      IWCS
+    "pdf": |-
+      https://www.semanticscholar.org/paper/d6107f193ed0e93dceb560d7848046129921f0af
+  - "title": |-
+      Nichelle and Nancy: The Influence of Demographic Attributes and Tokenization Length on First Name Biases
+    "authors": |-
+      Haozhe An, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      http://arxiv.org/pdf/2305.16577
+  - "title": |-
+      Multilingual large language models leak human stereotypes across language boundaries
+    "authors": |-
+      Yang Trista Cao, Anna Sotnikova, Jieyu Zhao, Linda X. Zou, Rachel Rudinger, Hal Daumé III
+    "venue": |-
+      Proceedings of the Fourth Workshop on NLP for Positive Impact (NLP4PI)
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f8677f55d5709d2cbff23721b74cabc86a16677d
+- "year": !!int |-
+    2022
+  "papers":
+  - "title": |-
+      Agent-Specific Deontic Modality Detection in Legal Language
+    "authors": |-
+      Abhilasha Sancheti, Aparna Garimella, Balaji Vasan Srinivasan, Rachel Rudinger
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      http://arxiv.org/pdf/2211.12752
+  - "title": |-
+      SODAPOP: Open-Ended Discovery of Social Biases in Social Commonsense Reasoning Models
+    "authors": |-
+      Haozhe An, Zongxia Li, Jieyu Zhao, Rachel Rudinger
+    "venue": |-
+      Conference of the European Chapter of the Association for Computational Linguistics
+    "pdf": |-
+      http://arxiv.org/pdf/2210.07269
+  - "title": |-
+      What to Read in a Contract? Party-Specific Summarization of Important Obligations, Entitlements, and Prohibitions in Legal Documents
+    "authors": |-
+      Abhilasha Sancheti, Aparna Garimella, Balaji Vasan Srinivasan, Rachel Rudinger
+    "venue": |-
+      arXiv
+    "pdf": |-
+      http://arxiv.org/pdf/2212.09825
+  - "title": |-
+      Theory-Grounded Measurement of U.S. Social Stereotypes in English Language Models
+    "authors": |-
+      Yang Trista Cao, Anna Sotnikova, Hal Daumé III, Rachel Rudinger, L. Zou
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://arxiv.org/pdf/2206.11684
+  - "title": |-
+      What to Read in a Contract? Party-Specific Summarization of Legal Obligations, Entitlements, and Prohibitions
+    "authors": |-
+      Abhilasha Sancheti, Aparna Garimella, Balaji Vasan Srinivasan, Rachel Rudinger
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://aclanthology.org/2023.emnlp-main.909.pdf
+  - "title": |-
+      Partial-input baselines show that NLI models can ignore context, but they don’t.
+    "authors": |-
+      Neha Srikanth, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://arxiv.org/pdf/2205.12181
+  - "title": |-
+      The First Workshop on Commonsense Representation and Reasoning May 27 , 2022
+    "authors": |-
+      Antoine Bosselut, Xiangci Li, Bill Yuchen Lin, Vered Schwartz, Bodhisattwa Prasad Majumdar, Yash Kumar Lal, Rachel Rudinger, Xiang Ren, Niket Tandon, Yucheng Lin
+    "pdf": |-
+      https://www.semanticscholar.org/paper/b71c245e093568d8c95aa889f968ce72b18e3d8b
+  - "title": |-
+      Entailment Relation Aware Paraphrase Generation
+    "authors": |-
+      Abhilasha Sancheti, Balaji Vasan Srinivasan, Rachel Rudinger
+    "venue": |-
+      AAAI
+    "pdf": |-
+      http://arxiv.org/pdf/2203.10483
+  - "title": |-
+      Recognition of They/Them as Singular Personal Pronouns in Coreference Resolution
+    "authors": |-
+      Connor Baumler, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://aclanthology.org/2022.naacl-main.250.pdf
+- "year": !!int |-
+    2021
+  "papers":
+  - "title": |-
+      Human Schema Curation via Causal Association Rule Mining
+    "authors": |-
+      Noah Weber, Anton Belyy, Nils Holzenberger, Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      Law
+    "pdf": |-
+      https://www.semanticscholar.org/paper/7777e79ba67cb819df211d6f561f759e5a5b0137
+  - "title": |-
+      What do Large Language Models Learn about Scripts?
+    "authors": |-
+      Abhilasha Sancheti, Rachel Rudinger
+    "venue": |-
+      STARSEM
+    "pdf": |-
+      https://aclanthology.org/2022.starsem-1.1.pdf
+  - "title": |-
+      Analyzing Stereotypes in Generative Text Inference Tasks
+    "authors": |-
+      Anna Sotnikova, Yang Trista Cao, Hal Daumé III, Rachel Rudinger
+    "venue": |-
+      Findings
+    "pdf": |-
+      https://doi.org/10.18653/v1/2021.findings-acl.355
+  - "title": |-
+      Human Schema Curation via Causal Association Rule Mining
+    "authors": |-
+      Noah Weber, Anton Belyy, Nils Holzenberger, Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      Law
+    "pdf": |-
+      https://www.semanticscholar.org/paper/7777e79ba67cb819df211d6f561f759e5a5b0137
+  - "title": |-
+      MedNLI Is Not Immune: Natural Language Inference Artifacts in the Clinical Domain
+    "authors": |-
+      Christine Herlihy, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://aclanthology.org/2021.acl-short.129.pdf
+- "year": !!int |-
+    2020
+  "papers":
+  - "title": |-
+      Learning to Rationalize for Nonmonotonic Reasoning with Distant Supervision
+    "authors": |-
+      Faeze Brahman, Vered Shwartz, Rachel Rudinger, Yejin Choi
+    "venue": |-
+      AAAI
+    "pdf": |-
+      https://ojs.aaai.org/index.php/AAAI/article/download/17492/17299
+  - "title": |-
+      Thinking Like a Skeptic: Defeasible Inference in Natural Language
+    "authors": |-
+      Rachel Rudinger, Vered Shwartz, Jena D. Hwang, Chandra Bhagavatula, Maxwell Forbes, Ronan Le Bras, Noah A. Smith, Yejin Choi
+    "venue": |-
+      Findings
+    "pdf": |-
+      https://www.aclweb.org/anthology/2020.findings-emnlp.418.pdf
+  - "title": |-
+      “You Are Grounded!”: Latent Name Artifacts in Pre-trained Language Models
+    "authors": |-
+      Vered Shwartz, Rachel Rudinger, Oyvind Tafjord
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/2020.emnlp-main.556.pdf
+  - "title": |-
+      Causal Inference of Script Knowledge
+    "authors": |-
+      Noah Weber, Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/2020.emnlp-main.612.pdf
+- "year": !!int |-
+    2019
+  "papers":
+  - "title": |-
+      The Universal Decompositional Semantics Dataset and Decomp Toolkit
+    "authors": |-
+      A. White, Elias Stengel-Eskin, Siddharth Vashishtha, Venkata S Govindarajan, D. Reisinger, Tim Vieira, Keisuke Sakaguchi, Sheng Zhang, Francis Ferraro, Rachel Rudinger, Kyle Rawlins, Benjamin Van Durme
+    "venue": |-
+      International Conference on Language Resources and Evaluation
+    "pdf": |-
+      https://www.semanticscholar.org/paper/01aa9c5b5b6039b6230f03ac260f5a83cc81e099
+  - "title": |-
+      Decompositional Semantics for Events, Participants, and Scripts in Text
+    "authors": |-
+      Rachel Rudinger
+    "pdf": |-
+      https://www.semanticscholar.org/paper/4632d398cc474049dd79470141a24ced0babd5ea
+  - "title": |-
+      Metrics matter in community detection
+    "authors": |-
+      Arya D. McCarthy, Tongfei Chen, Rachel Rudinger, D. Matula
+    "venue": |-
+      International Workshop on Complex Networks & Their Applications
+    "pdf": |-
+      http://arxiv.org/pdf/1901.01354
+  - "title": |-
+      On Measuring Social Biases in Sentence Encoders
+    "authors": |-
+      Chandler May, Alex Wang, Shikha Bordia, Samuel R. Bowman, Rachel Rudinger
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://arxiv.org/pdf/1903.10561
+  - "title": |-
+      ParaBank: Monolingual Bitext Generation and Sentential Paraphrasing via Lexically-constrained Neural Machine Translation
+    "authors": |-
+      J. Hu, Rachel Rudinger, Matt Post, Benjamin Van Durme
+    "venue": |-
+      AAAI
+    "pdf": |-
+      https://ojs.aaai.org/index.php/AAAI/article/download/4618/4496
+- "year": !!int |-
+    2018
+  "papers":
+  - "title": |-
+      Collecting Diverse Natural Language Inference Problems for Sentence Representation Evaluation
+    "authors": |-
+      Adam Poliak, Aparajita Haldar, Rachel Rudinger, J. Hu, Ellie Pavlick, Aaron Steven White, Benjamin Van Durme
+    "pdf": |-
+      https://www.aclweb.org/anthology/W18-5441.pdf
+  - "title": |-
+      Neural Models of Factuality
+    "authors": |-
+      Rachel Rudinger, Aaron Steven White, Benjamin Van Durme
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://www.aclweb.org/anthology/N18-1067.pdf
+  - "title": |-
+      Cross-lingual Decompositional Semantic Parsing
+    "authors": |-
+      Sheng Zhang, Xutai Ma, Rachel Rudinger, Kevin Duh, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/D18-1194.pdf
+  - "title": |-
+      Hypothesis Only Baselines in Natural Language Inference
+    "authors": |-
+      Adam Poliak, Jason Naradowsky, Aparajita Haldar, Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      International Workshop on Semantic Evaluation
+    "pdf": |-
+      https://www.aclweb.org/anthology/S18-2023.pdf
+  - "title": |-
+      Gender Bias in Coreference Resolution
+    "authors": |-
+      Rachel Rudinger, Jason Naradowsky, Brian Leonard, Benjamin Van Durme
+    "venue": |-
+      NAACL
+    "pdf": |-
+      https://www.aclweb.org/anthology/N18-2002.pdf
+  - "title": |-
+      Towards a Unified Natural Language Inference Framework to Evaluate Sentence Representations
+    "authors": |-
+      Adam Poliak, Aparajita Haldar, Rachel Rudinger, J. Hu, Ellie Pavlick, A. White, Benjamin Van Durme
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/c40665520563fb872b051bd27d3b43e042869ba4
+  - "title": |-
+      Neural-Davidsonian Semantic Proto-role Labeling
+    "authors": |-
+      Rachel Rudinger, Adam R. Teichert, Ryan Culkin, Sheng Zhang, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/D18-1114.pdf
+  - "title": |-
+      Lexicosyntactic Inference in Neural Models
+    "authors": |-
+      Aaron Steven White, Rachel Rudinger, Kyle Rawlins, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/D18-1501.pdf
+- "year": !!int |-
+    2017
+  "papers":
+  - "title": |-
+      Social Bias in Elicited Natural Language Inferences
+    "authors": |-
+      Rachel Rudinger, Chandler May, Benjamin Van Durme
+    "venue": |-
+      EthNLP@EACL
+    "pdf": |-
+      https://www.aclweb.org/anthology/W17-1609.pdf
+  - "title": |-
+      An Evaluation of PredPatt and Open IE via Stage 1 Semantic Role Labeling
+    "authors": |-
+      Sheng Zhang, Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      IWCS
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f01a07ef5d848ee6ed48224ff3d86db353c2ead9
+  - "title": |-
+      Skip-Prop: Representing Sentences with One Vector Per Proposition
+    "authors": |-
+      Rachel Rudinger, Kevin Duh, Benjamin Van Durme
+    "venue": |-
+      IWCS
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f92598f6470e36a278b08602217a37d7fa8c4f5c
+- "year": !!int |-
+    2016
+  "papers":
+  - "title": |-
+      Universal Decompositional Semantics on Universal Dependencies
+    "authors": |-
+      Aaron Steven White, D. Reisinger, Keisuke Sakaguchi, Tim Vieira, Sheng Zhang, Rachel Rudinger, Kyle Rawlins, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://aclanthology.org/D16-1177.pdf
+  - "title": |-
+      Ordinal Common-sense Inference
+    "authors": |-
+      Sheng Zhang, Rachel Rudinger, Kevin Duh, Benjamin Van Durme
+    "venue": |-
+      TACL
+    "pdf": |-
+      http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00068
+  - "title": |-
+      Computational linking theory
+    "authors": |-
+      A. White, D. Reisinger, Rachel Rudinger, Kyle Rawlins, Benjamin Van Durme
+    "venue": |-
+      arXiv
+    "pdf": |-
+      https://www.semanticscholar.org/paper/cc69df198651b0d28055a28615585dc73eff649b
+- "year": !!int |-
+    2015
+  "papers":
+  - "title": |-
+      Script Induction as Language Modeling
+    "authors": |-
+      Rachel Rudinger, Pushpendre Rastogi, Francis Ferraro, Benjamin Van Durme
+    "venue": |-
+      EMNLP
+    "pdf": |-
+      https://www.aclweb.org/anthology/D15-1195.pdf
+  - "title": |-
+      Semantic Proto-Roles
+    "authors": |-
+      D. Reisinger, Rachel Rudinger, Francis Ferraro, Craig Harman, Kyle Rawlins, Benjamin Van Durme
+    "venue": |-
+      TACL
+    "pdf": |-
+      http://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00152
+  - "title": |-
+      Learning to predict script events from domain-specific text
+    "authors": |-
+      Rachel Rudinger, Vera Demberg, Ashutosh Modi, Benjamin Van Durme, Manfred Pinkal
+    "venue": |-
+      International Workshop on Semantic Evaluation
+    "pdf": |-
+      https://doi.org/10.18653/v1/s15-1024
+- "year": !!int |-
+    2014
+  "papers":
+  - "title": |-
+      Is the Stanford Dependency Representation Semantic?
+    "authors": |-
+      Rachel Rudinger, Benjamin Van Durme
+    "venue": |-
+      EVENTS@ACL
+    "pdf": |-
+      http://www.aclweb.org/anthology/W/W14/W14-2908.pdf
+- "year": !!int |-
+    2013
+  "papers":
+  - "title": |-
+      Domain Adaptation in Machine Translation : Final Report
+    "authors": |-
+      Marine Carpuat, Hal Daumé III, Alexander M. Fraser, Chris Quirk, Fabienne Braune, Ann Clifton, Ann Irvine, Jagadeesh Jagarlamudi, John Morgan, M. Razmara, Ales Tamchyna, Katharine Henry, Rachel Rudinger
+    "pdf": |-
+      https://www.semanticscholar.org/paper/b922faaa2944139ead8dedd3549cbe121698306c
+  - "title": |-
+      SenseSpotting: Never let your parallel data tie you to an old domain
+    "authors": |-
+      Marine Carpuat, Hal Daumé III, Katharine Henry, Ann Irvine, Jagadeesh Jagarlamudi, Rachel Rudinger
+    "venue": |-
+      ACL
+    "pdf": |-
+      https://www.semanticscholar.org/paper/f2670fcc8a3e944d796775d1a2d96e5b81d79909

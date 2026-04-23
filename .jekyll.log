@@ -1,0 +1,964 @@
+Configuration file: _config.yml
+Configuration file: .tmp_local_config.yml
+[33m       Deprecation: The 'gems' configuration option has been renamed to 'plugins'. Please update your config file accordingly.[0m
+To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
+            Source: /Users/nishantbalepur/Desktop/Repositories/rudinger.github.io
+       Destination: /Users/nishantbalepur/Desktop/Repositories/rudinger.github.io/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    done in 0.096 seconds.
+ Auto-regeneration: enabled for '/Users/nishantbalepur/Desktop/Repositories/rudinger.github.io'
+    Server address: http://127.0.0.1:4000/rachel-new-website/
+  Server running... press ctrl-c to stop.
+[2026-04-23 15:20:39] ERROR '/favicon.ico' not found.
+[2026-04-23 15:20:39] ERROR '/favicon.ico' not found.
+      Regenerating: 1 file(s) changed at 2026-04-23 15:20:54
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.096347 seconds.
+                    
+[2026-04-23 15:21:05] ERROR '/favicon.ico' not found.
+      Regenerating: 1 file(s) changed at 2026-04-23 15:21:36
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.083999 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:21:37
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.07268 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:21:42
+                    _data/papers_old.yml
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.073695 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:22:31
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.092884 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:22:36
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.072092 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:22:40
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.076163 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:22:57
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.065543 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:02
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.066324 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:04
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.097367 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:04
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.065987 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:09
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.069477 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:15
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.102466 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:15
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.070114 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:24
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.084205 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:26
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.078664 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:28
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.080293 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:29
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.080162 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:38
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.094184 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:38
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.069595 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:38
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.070088 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:42
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.07053 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:42
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.069343 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:24:46
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.070645 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:24:46
+                    .jekyll.log
+                    README.md
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.078085 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:25:01
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.077429 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:25:30
+                    .jekyll.log
+                    get_papers.py
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.067291 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:25:33
+                    get_papers_merge.py
+                    .jekyll.log
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.077481 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:25:36
+                    get_papers_merge.py
+                    .jekyll.log
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.067599 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:25:36
+                    get_papers_merge.py
+                    .jekyll.log
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.061602 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:25:40
+                    _data/papers_copy.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.085113 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:25:47
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.085738 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:25:47
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.078856 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:25:47
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.071507 seconds.
+                    
+      Regenerating: 1 file(s) changed at 2026-04-23 15:26:06
+                    _data/papers.yml
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.075698 seconds.
+                    
+      Regenerating: 2 file(s) changed at 2026-04-23 15:26:09
+                    .jekyll.log
+                    get_papers.py
+       Jekyll Feed: Generating feed for posts
+[33m       Deprecation: You are using 'kramdown.coderay' in your configuration, please use 'syntax_highlighter_opts' instead.[0m
+[33m       Deprecation: You are using 'default_lang'. Normalizing to default_lang.[0m
+[33m       Deprecation: You are using 'guess_lang'. Normalizing to guess_lang.[0m
+[33m       Deprecation: You are using 'css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'line_number_start'. Normalizing to line_number_start.[0m
+[33m       Deprecation: You are using 'tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'wrap'. Normalizing to wrap.[0m
+[33m       Deprecation: You are using 'line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers'. Normalizing to line_numbers.[0m
+[33m       Deprecation: You are using 'coderay_line_numbers_start'. Normalizing to line_numbers_start.[0m
+[33m       Deprecation: You are using 'coderay_tab_width'. Normalizing to tab_width.[0m
+[33m       Deprecation: You are using 'coderay_bold_every'. Normalizing to bold_every.[0m
+[33m       Deprecation: You are using 'coderay_css'. Normalizing to css.[0m
+                    ...done in 0.068309 seconds.
+                    

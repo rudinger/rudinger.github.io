@@ -1,0 +1,8 @@
+- title: "Ph.D. Students"
+  students:
+    - name: "Nishant Balepur"
+      image: "nishant.png"
+      website: "https://nbalepur.github.io/"
+      email: "nbalepur@umd.edu"
+      twitter: "nbalepur"
+      keywords: "Human-AI Collaboration, Evaluation, NLP+Edu"

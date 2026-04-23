@@ -5,7 +5,27 @@
 layout: default
 ---
 
-<img src="assets/images/rr.jpg" alt="Drawing" style="width: 200px;"/> 
+<script>
+// Image fallback handler for profile images
+function handleImageError(img) {
+  // Only fallback if we're not already showing the default image
+  if (img.src.indexOf('default.jpg') === -1) {
+    img.src = '{{ site.baseurl }}/assets/images/default.jpg';
+  }
+}
+
+// Apply fallback to all profile images on page load
+document.addEventListener('DOMContentLoaded', function() {
+  const profileImages = document.querySelectorAll('img[src*="/assets/images/"]');
+  profileImages.forEach(img => {
+    img.addEventListener('error', function() {
+      handleImageError(this);
+    });
+  });
+});
+</script>
+
+<img src="{{ site.baseurl }}/assets/images/rr.jpg" alt="Drawing" style="width: 200px;"/> 
 
 
 I am an Assistant Professor in [Computer Science](https://www.cs.umd.edu/) at the University of Maryland, College Park.
