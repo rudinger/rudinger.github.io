@@ -42,3 +42,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - index.md.ignore
+  - cv.md
+  - news.md
+  - publications.md
